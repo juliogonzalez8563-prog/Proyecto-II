@@ -1,0 +1,81 @@
+<<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIKE ZONE | BMX & Downhill</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://maps.googleapis.com/maps/api/js?key=TU_API_KEY_AQUI&callback=initMap" async defer></script>
+</head>
+<body>
+  <header>
+    <h1>BIKE ZONE</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#galeria">Galería</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h2>Bienvenido a BIKE ZONE</h2>
+    <p>Tu tienda y taller especializado en BMX Dirt Jump y Downhill.</p>
+  </section>
+
+  <!-- GALERÍA DE IMÁGENES -->
+  <section id="galeria" class="gallery">
+    <h2>Galería Dirt Jump & Downhill</h2>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1521210739076-dc45c2b66b59?auto=format&fit=crop&w=800&q=80" alt="BMX Dirt Jump">
+      <img src="https://images.unsplash.com/photo-1600700903048-6ddf9ee17315?auto=format&fit=crop&w=800&q=80" alt="Downhill montaña">
+      <img src="https://images.unsplash.com/photo-1509557965875-b88c97052f2b?auto=format&fit=crop&w=800&q=80" alt="Salto BMX aire">
+      <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8d7?auto=format&fit=crop&w=800&q=80" alt="Downhill bosque">
+    </div>
+  </section>
+
+  <section id="eventos" class="map-section">
+    <h2>Ubicación y Eventos BMX</h2>
+    <p>Encuentra nuestra tienda y próximos eventos en el mapa.</p>
+    <div id="map"></div>
+  </section>
+
+  <section id="horarios" class="schedule">
+    <h2>Horarios</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Día</th>
+          <th>Horario</th>
+          <th>Actividad</th>
+        </tr>
+      </thead>
+      <tbody id="schedule-body"></tbody>
+    </table>
+  </section>
+
+  <section id="contacto" class="contact">
+    <h2>Contáctanos</h2>
+    <form id="contactForm">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" required>
+
+      <label for="email">Correo:</label>
+      <input type="email" id="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="mensaje-confirmacion"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 BIKE ZONE - BMX & Downhill</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
